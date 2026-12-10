@@ -1,11 +1,10 @@
 {
   "cpu_models": [
-    "AMD EPYC 7763 64-Core Processor",
     "AMD EPYC 9V45 96-Core Processor",
     "INTEL(R) XEON(R) PLATINUM 8573C",
     "Intel(R) Xeon(R) 6975P-C"
   ],
-  "distinct_cpu_models": 4,
+  "distinct_cpu_models": 3,
   "generated_from": "rankings.json of each run in the window; nothing re-derived",
   "groups": [
     {
@@ -28,7 +27,7 @@
           "allocator": "jemalloc",
           "beats_control_but_inside_its_own_noise": false,
           "beats_control_every_run": true,
-          "between_run_spread": 0.14930878854940502,
+          "between_run_spread": 0.1538265930810305,
           "crosses_control": false,
           "integration": "rust-global",
           "is_baseline": false,
@@ -38,28 +37,28 @@
           "positions": [
             1,
             1,
-            2,
             1,
+            2,
             1,
             1
           ],
           "rank_stable": false,
           "rel_rss": {
-            "max": 1.6197301854974704,
-            "median": 1.6103846874504546,
+            "max": 1.6467116357504217,
+            "median": 1.6171300500136925,
             "min": 1.5927487352445193
           },
           "rel_time": {
             "max": 0.9159460955822292,
-            "median": 0.8672073037703867,
+            "median": 0.8417378903980918,
             "min": 0.7864644236350768,
             "values": [
+              0.7984953754612131,
               0.9159460955822292,
               0.7864644236350768,
               0.8812566805332199,
               0.8969832108894953,
-              0.8022191002629636,
-              0.8531579270075536
+              0.8022191002629636
             ]
           },
           "variant": "default",
@@ -72,7 +71,7 @@
           "allocator": "rpmalloc",
           "beats_control_but_inside_its_own_noise": false,
           "beats_control_every_run": true,
-          "between_run_spread": 0.13971232841113385,
+          "between_run_spread": 0.14721386065554218,
           "crosses_control": false,
           "integration": "rust-global",
           "is_baseline": false,
@@ -82,34 +81,34 @@
           "positions": [
             2,
             2,
-            1,
             2,
+            1,
             2,
             2
           ],
           "rank_stable": false,
           "rel_rss": {
-            "max": 1.1085470085470086,
+            "max": 1.1205733558178752,
             "median": 1.0935919055649241,
             "min": 1.0935919055649241
           },
           "rel_time": {
             "max": 0.94022004775301,
-            "median": 0.8682763166852818,
-            "min": 0.8189111418446663,
+            "median": 0.8517012977605569,
+            "min": 0.814837811584343,
             "values": [
+              0.814837811584343,
               0.94022004775301,
               0.8189111418446663,
               0.8805628810365561,
               0.9106368353328406,
-              0.8228397144845578,
-              0.8559897523340075
+              0.8228397144845578
             ]
           },
           "variant": "default",
           "within_run_mad": {
-            "max": 0.024703844,
-            "min": 0.014369003
+            "max": 0.029783647,
+            "min": 0.014740741
           }
         },
         {
@@ -124,12 +123,12 @@
           "loses_to_control_every_run": false,
           "n_runs": 6,
           "positions": [
+            4,
             3,
             3,
             3,
             3,
-            3,
-            4
+            3
           ],
           "rank_stable": false,
           "rel_rss": {
@@ -153,14 +152,14 @@
           "variant": "default",
           "within_run_mad": {
             "max": 0.031810049,
-            "min": 0.015753928
+            "min": 0.013663518
           }
         },
         {
           "allocator": "mimalloc",
           "beats_control_but_inside_its_own_noise": false,
           "beats_control_every_run": false,
-          "between_run_spread": 0.10414433376794573,
+          "between_run_spread": 0.09002396235860284,
           "crosses_control": true,
           "integration": "rust-global",
           "is_baseline": false,
@@ -168,30 +167,30 @@
           "loses_to_control_every_run": false,
           "n_runs": 6,
           "positions": [
+            3,
             4,
             4,
             4,
             4,
-            4,
-            3
+            4
           ],
           "rank_stable": false,
           "rel_rss": {
             "max": 3.927350427350427,
-            "median": 3.875,
+            "median": 3.875210792580101,
             "min": 3.873102866779089
           },
           "rel_time": {
             "max": 1.0780184959227546,
             "median": 1.0334723896367448,
-            "min": 0.970388202436469,
+            "min": 0.9849812164194409,
             "values": [
+              0.9849812164194409,
               1.0473713294437803,
               1.015052036892445,
               1.0780184959227546,
               1.0360057874330186,
-              1.030938991840471,
-              0.970388202436469
+              1.030938991840471
             ]
           },
           "variant": "default",
@@ -204,7 +203,7 @@
           "allocator": "snmalloc",
           "beats_control_but_inside_its_own_noise": false,
           "beats_control_every_run": false,
-          "between_run_spread": 0.12217183049640637,
+          "between_run_spread": 0.12518527385510175,
           "crosses_control": false,
           "integration": "rust-global",
           "is_baseline": false,
@@ -227,15 +226,15 @@
           },
           "rel_time": {
             "max": 1.2097316293748817,
-            "median": 1.1650742714500204,
+            "median": 1.1370287576482,
             "min": 1.0673923729675656,
             "values": [
+              1.0870163827090606,
               1.2069637430397733,
               1.0929772321469349,
               1.2097316293748817,
               1.1810802831494653,
-              1.0673923729675656,
-              1.1490682597505755
+              1.0673923729675656
             ]
           },
           "variant": "default",
@@ -248,7 +247,7 @@
           "allocator": "hardened_malloc",
           "beats_control_but_inside_its_own_noise": false,
           "beats_control_every_run": false,
-          "between_run_spread": 0.04561090643755833,
+          "between_run_spread": 0.044446610285823134,
           "crosses_control": false,
           "integration": "rust-global",
           "is_baseline": false,
@@ -267,25 +266,25 @@
           "rel_rss": {
             "max": 2.887179487179487,
             "median": 2.8684654300168635,
-            "min": 2.84822934232715
+            "min": 2.8347386172006743
           },
           "rel_time": {
             "max": 1.3026940456891989,
-            "median": 1.267190785543093,
-            "min": 1.2448963253312568,
+            "median": 1.2821818404936116,
+            "min": 1.24570540910922,
             "values": [
+              1.279955157102397,
               1.301041084091797,
               1.24570540910922,
               1.2844085238848262,
               1.3026940456891989,
-              1.24997304720136,
-              1.2448963253312568
+              1.24997304720136
             ]
           },
           "variant": "default",
           "within_run_mad": {
             "max": 0.044308224,
-            "min": 0.014916593
+            "min": 0.012808334
           }
         }
       ]
@@ -297,6 +296,21 @@
     "keep": 6,
     "n_runs": 6,
     "runs": [
+      {
+        "ci_run_id": "48613832820",
+        "corpus_seed": 20260901,
+        "cpu_count": 4,
+        "cpu_model": "Intel(R) Xeon(R) 6975P-C",
+        "emulated": false,
+        "git_commit": "76d54949344b4319997669bfed95b1cfee2dd812",
+        "kernel": "Linux 7.0.0-1018-aws",
+        "run_id": "20261210-181745",
+        "runtime": "docker",
+        "started_at": "2026-12-10T18:17:45Z",
+        "suites": [
+          "core"
+        ]
+      },
       {
         "ci_run_id": "47831169062",
         "corpus_seed": 20260901,
@@ -368,21 +382,6 @@
         "run_id": "20261123-124845",
         "runtime": "docker",
         "started_at": "2026-11-23T12:48:45Z",
-        "suites": [
-          "core"
-        ]
-      },
-      {
-        "ci_run_id": "44517095199",
-        "corpus_seed": 20260901,
-        "cpu_count": 4,
-        "cpu_model": "AMD EPYC 7763 64-Core Processor",
-        "emulated": false,
-        "git_commit": "56f19fb14a6a60391d11024888e5808c80971c5b",
-        "kernel": "Linux 7.0.0-1017-azure",
-        "run_id": "20261119-114330",
-        "runtime": "docker",
-        "started_at": "2026-11-19T11:43:30Z",
         "suites": [
           "core"
         ]

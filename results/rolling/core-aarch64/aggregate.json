@@ -11,15 +11,12 @@
         "rpmalloc",
         "mimalloc"
       ],
-      "control_crossers": [
-        "snmalloc"
-      ],
+      "control_crossers": [],
       "group": "alpine / aarch64 / static-lto / distro",
       "ordering_transfers": false,
       "rank_movers": [
         "jemalloc",
-        "rpmalloc",
-        "snmalloc"
+        "rpmalloc"
       ],
       "rows": [
         {
@@ -35,8 +32,8 @@
           "n_runs": 6,
           "positions": [
             1,
-            2,
             1,
+            2,
             1,
             1,
             1
@@ -44,7 +41,7 @@
           "rank_stable": false,
           "rel_rss": {
             "max": 1.5296981499513145,
-            "median": 1.5063291139240507,
+            "median": 1.498539435248296,
             "min": 1.498539435248296
           },
           "rel_time": {
@@ -52,25 +49,25 @@
             "median": 0.7635800075269473,
             "min": 0.7314869470500404,
             "values": [
+              0.7455907682893548,
               0.7314869470500404,
               0.7867404073663616,
               0.7537065218299259,
               0.8071705778907304,
-              0.7734534932239687,
-              0.7482616692318094
+              0.7734534932239687
             ]
           },
           "variant": "default",
           "within_run_mad": {
             "max": 0.03560865,
-            "min": 0.008793118
+            "min": 0.007759785
           }
         },
         {
           "allocator": "rpmalloc",
           "beats_control_but_inside_its_own_noise": false,
           "beats_control_every_run": true,
-          "between_run_spread": 0.07983109288882569,
+          "between_run_spread": 0.07728135407450806,
           "crosses_control": false,
           "integration": "rust-global",
           "is_baseline": false,
@@ -79,8 +76,8 @@
           "n_runs": 6,
           "positions": [
             2,
-            1,
             2,
+            1,
             2,
             2,
             2
@@ -94,14 +91,14 @@
           "rel_time": {
             "max": 0.8225665779491762,
             "median": 0.7782933305601821,
-            "min": 0.7604345707824728,
+            "min": 0.7624190154963266,
             "values": [
+              0.7678757411983343,
               0.7624190154963266,
               0.7840320718386199,
               0.7725545892817444,
               0.8225665779491762,
-              0.7875466788497832,
-              0.7604345707824728
+              0.7875466788497832
             ]
           },
           "variant": "default",
@@ -114,7 +111,7 @@
           "allocator": "mimalloc",
           "beats_control_but_inside_its_own_noise": false,
           "beats_control_every_run": true,
-          "between_run_spread": 0.0764007757957531,
+          "between_run_spread": 0.07648947268071508,
           "crosses_control": false,
           "integration": "rust-global",
           "is_baseline": false,
@@ -137,15 +134,15 @@
           },
           "rel_time": {
             "max": 0.9717546941439613,
-            "median": 0.9143700121045235,
+            "median": 0.9133097123151022,
             "min": 0.9018961158548036,
             "values": [
+              0.9074712496880631,
               0.9018961158548036,
               0.9155140293522462,
               0.9111053952779581,
               0.9717546941439613,
-              0.9155178580880949,
-              0.9132259948568009
+              0.9155178580880949
             ]
           },
           "variant": "default",
@@ -171,9 +168,9 @@
             4,
             4,
             4,
-            5
+            4
           ],
-          "rank_stable": false,
+          "rank_stable": true,
           "rel_rss": {
             "max": 1.0,
             "median": 1.0,
@@ -194,7 +191,7 @@
           },
           "variant": "default",
           "within_run_mad": {
-            "max": 0.026238384,
+            "max": 0.032141242,
             "min": 0.014702399
           }
         },
@@ -202,12 +199,12 @@
           "allocator": "snmalloc",
           "beats_control_but_inside_its_own_noise": false,
           "beats_control_every_run": false,
-          "between_run_spread": 0.08184978827427514,
-          "crosses_control": true,
+          "between_run_spread": 0.0703537742060936,
+          "crosses_control": false,
           "integration": "rust-global",
           "is_baseline": false,
           "label": "snmalloc",
-          "loses_to_control_every_run": false,
+          "loses_to_control_every_run": true,
           "n_runs": 6,
           "positions": [
             5,
@@ -215,9 +212,9 @@
             5,
             5,
             5,
-            4
+            5
           ],
-          "rank_stable": false,
+          "rank_stable": true,
           "rel_rss": {
             "max": 1.6416747809152872,
             "median": 1.626095423563778,
@@ -225,15 +222,15 @@
           },
           "rel_time": {
             "max": 1.076934527855408,
-            "median": 1.0187682349726046,
-            "min": 0.9935485635223434,
+            "median": 1.0301792611656169,
+            "min": 1.004457528723562,
             "values": [
+              1.0318844414506594,
               1.004457528723562,
               1.0284740808805743,
               1.0586194892544405,
               1.076934527855408,
-              1.0090623890646349,
-              0.9935485635223434
+              1.0090623890646349
             ]
           },
           "variant": "default",
@@ -246,7 +243,7 @@
           "allocator": "hardened_malloc",
           "beats_control_but_inside_its_own_noise": false,
           "beats_control_every_run": false,
-          "between_run_spread": 0.08904451762225106,
+          "between_run_spread": 0.08883300217030961,
           "crosses_control": false,
           "integration": "rust-global",
           "is_baseline": false,
@@ -269,20 +266,20 @@
           },
           "rel_time": {
             "max": 1.198509354863964,
-            "median": 1.1440087436019777,
+            "median": 1.1467326808833502,
             "min": 1.0966416481342884,
             "values": [
+              1.1484009632866568,
               1.0966416481342884,
               1.128004406452523,
               1.1450643984800435,
               1.198509354863964,
-              1.167312343429208,
-              1.1429530887239119
+              1.167312343429208
             ]
           },
           "variant": "default",
           "within_run_mad": {
-            "max": 0.051271682,
+            "max": 0.048680834,
             "min": 0.026674823
           }
         }
@@ -295,6 +292,21 @@
     "keep": 6,
     "n_runs": 6,
     "runs": [
+      {
+        "ci_run_id": "48613832820",
+        "corpus_seed": 20260901,
+        "cpu_count": 4,
+        "cpu_model": "aarch64 CPU part 0xd49",
+        "emulated": false,
+        "git_commit": "76d54949344b4319997669bfed95b1cfee2dd812",
+        "kernel": "Linux 7.0.0-1020-azure",
+        "run_id": "20261210-181535",
+        "runtime": "docker",
+        "started_at": "2026-12-10T18:15:35Z",
+        "suites": [
+          "core"
+        ]
+      },
       {
         "ci_run_id": "47831169062",
         "corpus_seed": 20260901,
@@ -366,21 +378,6 @@
         "run_id": "20261123-124625",
         "runtime": "docker",
         "started_at": "2026-11-23T12:46:25Z",
-        "suites": [
-          "core"
-        ]
-      },
-      {
-        "ci_run_id": "44517095199",
-        "corpus_seed": 20260901,
-        "cpu_count": 4,
-        "cpu_model": "aarch64 CPU part 0xd49",
-        "emulated": false,
-        "git_commit": "56f19fb14a6a60391d11024888e5808c80971c5b",
-        "kernel": "Linux 7.0.0-1017-azure",
-        "run_id": "20261119-114239",
-        "runtime": "docker",
-        "started_at": "2026-11-19T11:42:39Z",
         "suites": [
           "core"
         ]

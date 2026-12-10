@@ -1,15 +1,15 @@
 {
-  "run_id": "20261119-114239",
-  "started_at": "2026-11-19T11:42:39Z",
+  "run_id": "20261210-181535",
+  "started_at": "2026-12-10T18:15:35Z",
   "suites": [
     "core"
   ],
   "host": {
-    "kernel": "Linux 7.0.0-1017-azure",
+    "kernel": "Linux 7.0.0-1020-azure",
     "arch": "aarch64",
     "cpu_model": "aarch64 CPU part 0xd49",
     "cpu_count": 4,
-    "mem_total_kb": 16324180,
+    "mem_total_kb": 16324116,
     "container_runtime": "docker",
     "runtime_version": "28.0.4",
     "emulated": false,
@@ -105,18 +105,18 @@
     "GITHUB_REF": "refs/heads/main",
     "GITHUB_REPOSITORY": "Azathothas/alloc-bench",
     "GITHUB_RUN_ATTEMPT": "1",
-    "GITHUB_RUN_ID": "44517095199",
-    "GITHUB_RUN_NUMBER": "22",
-    "GITHUB_SHA": "56f19fb14a6a60391d11024888e5808c80971c5b",
+    "GITHUB_RUN_ID": "48613832820",
+    "GITHUB_RUN_NUMBER": "28",
+    "GITHUB_SHA": "76d54949344b4319997669bfed95b1cfee2dd812",
     "GITHUB_WORKFLOW": "bench",
     "ImageOS": "ubuntu24-arm64",
-    "ImageVersion": "20261111.182.1",
+    "ImageVersion": "20261129.199.1",
     "RUNNER_ARCH": "ARM64",
-    "RUNNER_NAME": "GitHub Actions 1000073241",
+    "RUNNER_NAME": "GitHub Actions 1000074866",
     "RUNNER_OS": "Linux"
   },
   "corpus_seed": 20260901,
-  "git_commit": "56f19fb14a6a60391d11024888e5808c80971c5b",
+  "git_commit": "76d54949344b4319997669bfed95b1cfee2dd812",
   "git_dirty": false,
   "git_untracked": 2
 }

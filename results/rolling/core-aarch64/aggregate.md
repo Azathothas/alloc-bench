@@ -21,9 +21,7 @@ The last **6** run(s) of this suite, on **1** distinct CPU model(s). Primary wor
 
  **All 6 runs landed on the same CPU model.** Agreement between them is therefore evidence about repeatability on one machine, and says nothing about whether a result transfers to another.
 
- **The ordering does not transfer** in `alpine / aarch64 / static-lto / distro`. 3 allocator(s) changed rank between runs: **jemalloc**, **rpmalloc**, **snmalloc**. **No ordering is published for this group.**
-
- **Changed which side of the control they sit on:** **snmalloc**. A recommendation naming one of these is a statement about a machine, not about the allocator.
+ **The ordering does not transfer** in `alpine / aarch64 / static-lto / distro`. 2 allocator(s) changed rank between runs: **jemalloc**, **rpmalloc**. **No ordering is published for this group.**
 
 ## What survives every run in the window
 
@@ -33,16 +31,16 @@ The last **6** run(s) of this suite, on **1** distinct CPU model(s). Primary wor
 
 | allocator | mech | rel median ↓ | rel min ↓ | rel max ↓ | between-run spread ↓ | within-run MAD ↓ | rank | RSS rel ↓ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| jemalloc | `rust-global` | **0.764** | 0.731 | 0.807 | 9.9% | 0.9%–3.6% | 1/2/1/1/1/1  | 1.506 |
-| rpmalloc | `rust-global` | **0.778** | 0.760 | 0.823 | 8.0% | 1.4%–3.7% | 2/1/2/2/2/2  | 1.187 |
-| mimalloc | `rust-global` | **0.914** | 0.902 | 0.972 | 7.6% | 1.7%–5.8% | 3/3/3/3/3/3 | 4.378 |
-| system *(control)* | `baseline` | **1.000** | 1.000 | 1.000 | 0.0% | 1.5%–2.6% | 4/4/4/4/4/5 | 1.000 |
-| snmalloc | `rust-global` | **1.019** | 0.994 | 1.077 | 8.2% | 2.2%–4.9% | 5/5/5/5/5/4  | 1.626 |
-| hardened_malloc | `rust-global` | **1.144** | 1.097 | 1.199 | 8.9% | 2.7%–5.1% | 6/6/6/6/6/6 | 3.148 |
+| jemalloc | `rust-global` | **0.764** | 0.731 | 0.807 | 9.9% | 0.8%–3.6% | 1/1/2/1/1/1  | 1.499 |
+| rpmalloc | `rust-global` | **0.778** | 0.762 | 0.823 | 7.7% | 1.4%–3.7% | 2/2/1/2/2/2  | 1.187 |
+| mimalloc | `rust-global` | **0.913** | 0.902 | 0.972 | 7.6% | 1.7%–5.8% | 3/3/3/3/3/3 | 4.378 |
+| system *(control)* | `baseline` | **1.000** | 1.000 | 1.000 | 0.0% | 1.5%–3.2% | 4/4/4/4/4/4 | 1.000 |
+| snmalloc | `rust-global` | **1.030** | 1.004 | 1.077 | 7.0% | 2.2%–4.9% | 5/5/5/5/5/5 | 1.626 |
+| hardened_malloc | `rust-global` | **1.147** | 1.097 | 1.199 | 8.9% | 2.7%–4.9% | 6/6/6/6/6/6 | 3.148 |
 
  **`rank` is this cell's position in each run, newest first**, fastest = 1. A candidate marked  moved, and a moved rank is why no ordering is claimed.
 
- **The control's own position is how many allocators beat it that run: 3, 3, 3, 3, 3, 4.** That number moving is the same finding as the rank changes above, stated as a count.
+ **The control's own position is how many allocators beat it that run: 3, 3, 3, 3, 3, 3.** It did not move across this window.
 
  **The within-run MAD is a floor on the uncertainty, not a bound.** The widest cell here is **jemalloc**: it moved **9.9%** between runs while its own samples never spread more than **3.6%** within one.
 
@@ -50,11 +48,11 @@ The last **6** run(s) of this suite, on **1** distinct CPU model(s). Primary wor
 
 | started | CPU | cores | kernel | commit | CI run |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-10T18:15:35Z | aarch64 CPU part 0xd49 | 4 | `Linux 7.0.0-1020-azure` | `76d5494` | [`48613832820`](https://github.com/Azathothas/alloc-bench/actions/runs/48613832820) |
 | 2026-12-07T13:31:00Z | aarch64 CPU part 0xd49 | 4 | `Linux 7.0.0-1020-azure` | `4df3e17` | [`47831169062`](https://github.com/Azathothas/alloc-bench/actions/runs/47831169062) |
 | 2026-12-04T04:19:40Z | aarch64 CPU part 0xd49 | 4 | `Linux 7.0.0-1020-azure` | `7f556e6` | [`47265652213`](https://github.com/Azathothas/alloc-bench/actions/runs/47265652213) |
 | 2026-11-30T13:44:57Z | aarch64 CPU part 0xd49 | 4 | `Linux 7.0.0-1020-azure` | `1435803` | [`46431291950`](https://github.com/Azathothas/alloc-bench/actions/runs/46431291950) |
 | 2026-11-26T12:37:51Z | aarch64 CPU part 0xd49 | 4 | `Linux 7.0.0-1020-azure` | `0382827` | [`45821286657`](https://github.com/Azathothas/alloc-bench/actions/runs/45821286657) |
 | 2026-11-23T12:46:25Z | aarch64 CPU part 0xd49 | 4 | `Linux 7.0.0-1017-azure` | `8c9fa1e` | [`45177353300`](https://github.com/Azathothas/alloc-bench/actions/runs/45177353300) |
-| 2026-11-19T11:42:39Z | aarch64 CPU part 0xd49 | 4 | `Linux 7.0.0-1017-azure` | `56f19fb` | [`44517095199`](https://github.com/Azathothas/alloc-bench/actions/runs/44517095199) |
 
  **A measurement carries its conditions.** Never quote a figure above without naming which of these machines it came from - and where the window spans several, the figure is a range, not a number.
