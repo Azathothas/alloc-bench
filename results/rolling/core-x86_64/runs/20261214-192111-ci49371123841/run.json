@@ -1,26 +1,28 @@
 {
-  "run_id": "20261123-124845",
-  "started_at": "2026-11-23T12:48:45Z",
+  "run_id": "20261214-192111",
+  "started_at": "2026-12-14T19:21:11Z",
   "suites": [
     "core"
   ],
   "host": {
-    "kernel": "Linux 7.0.0-1017-azure",
+    "kernel": "Linux 7.0.0-1020-azure",
     "arch": "x86_64",
-    "cpu_model": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "cpu_model": "AMD EPYC 7763 64-Core Processor",
     "cpu_count": 4,
-    "mem_total_kb": 16366512,
+    "mem_total_kb": 16367500,
     "container_runtime": "docker",
     "runtime_version": "28.0.4",
     "emulated": false,
     "env": {
       "page_size_bytes": 4096,
       "transparent_hugepage": "madvise",
-      "cpu_caches": "L1d=48K L1i=32K L2=2048K L3=266240K",
+      "cpu_caches": "L1d=32K L1i=32K L2=512K L3=32768K",
       "numa_nodes": 1,
       "threads_per_core": 2,
-      "scaling_governor": "schedutil",
-      "cpus_allowed": "0-3"
+      "cpus_allowed": "0-3",
+      "unread": {
+        "scaling_governor": "/sys/devices/system/cpu/cpu0/cpufreq/scaling_governor: entity not found"
+      }
     }
   },
   "tool_versions": {
@@ -103,18 +105,18 @@
     "GITHUB_REF": "refs/heads/main",
     "GITHUB_REPOSITORY": "Azathothas/alloc-bench",
     "GITHUB_RUN_ATTEMPT": "1",
-    "GITHUB_RUN_ID": "45177353300",
-    "GITHUB_RUN_NUMBER": "23",
-    "GITHUB_SHA": "8c9fa1e3c266f5c533a9448ebf0aa1dbd4d238c0",
+    "GITHUB_RUN_ID": "49371123841",
+    "GITHUB_RUN_NUMBER": "29",
+    "GITHUB_SHA": "f6297713246a274c44408a77d7e363971a32470f",
     "GITHUB_WORKFLOW": "bench",
     "ImageOS": "ubuntu24",
-    "ImageVersion": "20261116.376.1",
+    "ImageVersion": "20261129.29.1",
     "RUNNER_ARCH": "X64",
-    "RUNNER_NAME": "GitHub Actions 1000073601",
+    "RUNNER_NAME": "GitHub Actions 1000075291",
     "RUNNER_OS": "Linux"
   },
   "corpus_seed": 20260901,
-  "git_commit": "8c9fa1e3c266f5c533a9448ebf0aa1dbd4d238c0",
+  "git_commit": "f6297713246a274c44408a77d7e363971a32470f",
   "git_dirty": false,
   "git_untracked": 2
 }
