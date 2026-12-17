@@ -31,28 +31,28 @@ The last **6** run(s) of this suite, on **3** distinct CPU model(s). Primary wor
 
 | allocator | mech | rel median ↓ | rel min ↓ | rel max ↓ | between-run spread ↓ | within-run MAD ↓ | rank | RSS rel ↓ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| jemalloc | `rust-global` | **0.861** | 0.786 | 0.916 | 15.0% | 1.2%–4.3% | 1/1/1/1/2/1  | 1.610 |
-| rpmalloc | `rust-global` | **0.868** | 0.815 | 0.940 | 14.4% | 0.9%–3.0% | 2/2/2/2/1/2  | 1.094 |
-| system *(control)* | `baseline` | **1.000** | 1.000 | 1.000 | 0.0% | 1.0%–3.2% | 4/4/3/3/3/3 | 1.000 |
-| mimalloc | `rust-global` | **1.026** | 0.982 | 1.078 | 9.4% | 0.5%–2.7% | 3/3/4/4/4/4  | 3.875 |
-| snmalloc | `rust-global` | **1.177** | 1.087 | 1.210 | 10.4% | 2.0%–4.7% | 5/5/5/5/5/5 | 1.513 |
-| hardened_malloc | `rust-global` | **1.282** | 1.185 | 1.303 | 9.2% | 1.3%–4.4% | 6/6/6/6/6/6 | 2.862 |
+| jemalloc | `rust-global` | **0.820** | 0.774 | 0.916 | 17.3% | 1.2%–4.3% | 1/1/1/1/1/2  | 1.617 |
+| rpmalloc | `rust-global` | **0.839** | 0.815 | 0.940 | 15.0% | 0.9%–3.0% | 2/2/2/2/2/1  | 1.094 |
+| system *(control)* | `baseline` | **1.000** | 1.000 | 1.000 | 0.0% | 1.0%–3.2% | 4/4/4/3/3/3 | 1.000 |
+| mimalloc | `rust-global` | **1.000** | 0.953 | 1.078 | 12.5% | 0.5%–2.7% | 3/3/3/4/4/4  | 3.876 |
+| snmalloc | `rust-global` | **1.133** | 1.034 | 1.210 | 15.5% | 2.0%–4.7% | 5/5/5/5/5/5 | 1.513 |
+| hardened_malloc | `rust-global` | **1.263** | 1.185 | 1.301 | 9.2% | 1.3%–4.4% | 6/6/6/6/6/6 | 2.862 |
 
  **`rank` is this cell's position in each run, newest first**, fastest = 1. A candidate marked  moved, and a moved rank is why no ordering is claimed.
 
- **The control's own position is how many allocators beat it that run: 3, 3, 2, 2, 2, 2.** That number moving is the same finding as the rank changes above, stated as a count.
+ **The control's own position is how many allocators beat it that run: 3, 3, 3, 2, 2, 2.** That number moving is the same finding as the rank changes above, stated as a count.
 
- **The within-run MAD is a floor on the uncertainty, not a bound.** The widest cell here is **jemalloc**: it moved **15.0%** between runs while its own samples never spread more than **4.3%** within one.
+ **The within-run MAD is a floor on the uncertainty, not a bound.** The widest cell here is **jemalloc**: it moved **17.3%** between runs while its own samples never spread more than **4.3%** within one.
 
 ## The runs in this window
 
 | started | CPU | cores | kernel | commit | CI run |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-17T09:55:57Z | Intel(R) Xeon(R) 6975P-C | 4 | `Linux 7.0.0-1018-aws` | `96adb36` | [`50025259518`](https://github.com/Azathothas/alloc-bench/actions/runs/50025259518) |
 | 2026-12-14T19:21:11Z | AMD EPYC 7763 64-Core Processor | 4 | `Linux 7.0.0-1020-azure` | `f629771` | [`49371123841`](https://github.com/Azathothas/alloc-bench/actions/runs/49371123841) |
 | 2026-12-10T18:17:45Z | Intel(R) Xeon(R) 6975P-C | 4 | `Linux 7.0.0-1018-aws` | `76d5494` | [`48613832820`](https://github.com/Azathothas/alloc-bench/actions/runs/48613832820) |
 | 2026-12-07T13:31:46Z | AMD EPYC 9V45 96-Core Processor | 4 | `Linux 7.0.0-1020-azure` | `4df3e17` | [`47831169062`](https://github.com/Azathothas/alloc-bench/actions/runs/47831169062) |
 | 2026-12-04T04:21:26Z | Intel(R) Xeon(R) 6975P-C | 4 | `Linux 7.0.0-1018-aws` | `7f556e6` | [`47265652213`](https://github.com/Azathothas/alloc-bench/actions/runs/47265652213) |
 | 2026-11-30T13:45:32Z | AMD EPYC 9V45 96-Core Processor | 4 | `Linux 7.0.0-1020-azure` | `1435803` | [`46431291950`](https://github.com/Azathothas/alloc-bench/actions/runs/46431291950) |
-| 2026-11-26T12:38:58Z | AMD EPYC 9V45 96-Core Processor | 4 | `Linux 7.0.0-1017-azure` | `0382827` | [`45821286657`](https://github.com/Azathothas/alloc-bench/actions/runs/45821286657) |
 
  **A measurement carries its conditions.** Never quote a figure above without naming which of these machines it came from - and where the window spans several, the figure is a range, not a number.
