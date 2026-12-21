@@ -27,7 +27,7 @@
           "allocator": "jemalloc",
           "beats_control_but_inside_its_own_noise": false,
           "beats_control_every_run": true,
-          "between_run_spread": 0.1349790785976374,
+          "between_run_spread": 0.1358242246281368,
           "crosses_control": false,
           "integration": "rust-global",
           "is_baseline": false,
@@ -39,8 +39,8 @@
             1,
             1,
             1,
-            2,
-            1
+            1,
+            2
           ],
           "rank_stable": false,
           "rel_rss": {
@@ -50,15 +50,15 @@
           },
           "rel_time": {
             "max": 0.7867404073663616,
-            "median": 0.7496486450596404,
+            "median": 0.7449840678947346,
             "min": 0.6855535239842441,
             "values": [
+              0.7443773675001143,
               0.6855535239842441,
               0.7547525928901507,
               0.7455907682893548,
               0.7314869470500404,
-              0.7867404073663616,
-              0.7537065218299259
+              0.7867404073663616
             ]
           },
           "variant": "default",
@@ -71,7 +71,7 @@
           "allocator": "rpmalloc",
           "beats_control_but_inside_its_own_noise": false,
           "beats_control_every_run": true,
-          "between_run_spread": 0.09059353563245943,
+          "between_run_spread": 0.09078972364668084,
           "crosses_control": false,
           "integration": "rust-global",
           "is_baseline": false,
@@ -83,26 +83,26 @@
             2,
             2,
             2,
-            1,
-            2
+            2,
+            1
           ],
           "rank_stable": false,
           "rel_rss": {
             "max": 1.186952288218111,
-            "median": 1.1791626095423564,
+            "median": 1.1713729308666017,
             "min": 1.1557935735150926
           },
           "rel_time": {
             "max": 0.7840320718386199,
-            "median": 0.7702151652400393,
+            "median": 0.7685508030443826,
             "min": 0.7142555568217858,
             "values": [
+              0.7692258648904308,
               0.7142555568217858,
               0.7831704575738726,
               0.7678757411983343,
               0.7624190154963266,
-              0.7840320718386199,
-              0.7725545892817444
+              0.7840320718386199
             ]
           },
           "variant": "default",
@@ -115,7 +115,7 @@
           "allocator": "mimalloc",
           "beats_control_but_inside_its_own_noise": false,
           "beats_control_every_run": true,
-          "between_run_spread": 0.04134957544699681,
+          "between_run_spread": 0.041517791469815345,
           "crosses_control": false,
           "integration": "rust-global",
           "is_baseline": false,
@@ -132,21 +132,21 @@
           ],
           "rank_stable": true,
           "rel_rss": {
-            "max": 4.379746835443038,
-            "median": 4.378042843232716,
+            "max": 4.379259980525803,
+            "median": 4.377069133398248,
             "min": 4.372444011684518
           },
           "rel_time": {
             "max": 0.9265766665578591,
-            "median": 0.9092883224830106,
+            "median": 0.9056041943107634,
             "min": 0.8889779804642747,
             "values": [
+              0.9037371389334637,
               0.8889779804642747,
               0.9265766665578591,
               0.9074712496880631,
               0.9018961158548036,
-              0.9155140293522462,
-              0.9111053952779581
+              0.9155140293522462
             ]
           },
           "variant": "default",
@@ -167,8 +167,8 @@
           "loses_to_control_every_run": false,
           "n_runs": 6,
           "positions": [
-            5,
             4,
+            5,
             4,
             4,
             4,
@@ -196,14 +196,14 @@
           "variant": "default",
           "within_run_mad": {
             "max": 0.032141242,
-            "min": 0.014702399
+            "min": 0.019831383
           }
         },
         {
           "allocator": "snmalloc",
           "beats_control_but_inside_its_own_noise": false,
           "beats_control_every_run": false,
-          "between_run_spread": 0.0843752204254874,
+          "between_run_spread": 0.06904891545187547,
           "crosses_control": true,
           "integration": "rust-global",
           "is_baseline": false,
@@ -211,8 +211,8 @@
           "loses_to_control_every_run": false,
           "n_runs": 6,
           "positions": [
-            4,
             5,
+            4,
             5,
             5,
             5,
@@ -220,26 +220,26 @@
           ],
           "rank_stable": false,
           "rel_rss": {
-            "max": 1.6416747809152872,
+            "max": 1.626095423563778,
             "median": 1.626095423563778,
             "min": 1.626095423563778
           },
           "rel_time": {
-            "max": 1.0586194892544405,
-            "median": 1.0301792611656169,
+            "max": 1.0422004946949999,
+            "median": 1.0210530783544565,
             "min": 0.9716978870158258,
             "values": [
+              1.0136320758283384,
               0.9716978870158258,
               1.0422004946949999,
               1.0318844414506594,
               1.004457528723562,
-              1.0284740808805743,
-              1.0586194892544405
+              1.0284740808805743
             ]
           },
           "variant": "default",
           "within_run_mad": {
-            "max": 0.048853614,
+            "max": 0.04572233,
             "min": 0.020721286
           }
         },
@@ -247,7 +247,7 @@
           "allocator": "hardened_malloc",
           "beats_control_but_inside_its_own_noise": false,
           "beats_control_every_run": false,
-          "between_run_spread": 0.060830253790622714,
+          "between_run_spread": 0.06167271250397991,
           "crosses_control": false,
           "integration": "rust-global",
           "is_baseline": false,
@@ -266,19 +266,19 @@
           "rel_rss": {
             "max": 3.1791626095423564,
             "median": 3.148003894839338,
-            "min": 3.148003894839338
+            "min": 3.132424537487829
           },
           "rel_time": {
             "max": 1.1484009632866568,
-            "median": 1.1331649342037988,
+            "median": 1.1176857273758323,
             "min": 1.0794702527524054,
             "values": [
+              1.1073670482991413,
               1.0794702527524054,
               1.1383254619550747,
               1.1484009632866568,
               1.0966416481342884,
-              1.128004406452523,
-              1.1450643984800435
+              1.128004406452523
             ]
           },
           "variant": "default",
@@ -296,6 +296,21 @@
     "keep": 6,
     "n_runs": 6,
     "runs": [
+      {
+        "ci_run_id": "50782102610",
+        "corpus_seed": 20260901,
+        "cpu_count": 4,
+        "cpu_model": "aarch64 CPU part 0xd49",
+        "emulated": false,
+        "git_commit": "74f3a449b7624ef8cc806be77fbf08b49dedf80f",
+        "kernel": "Linux 7.0.0-1020-azure",
+        "run_id": "20261221-103859",
+        "runtime": "docker",
+        "started_at": "2026-12-21T10:38:59Z",
+        "suites": [
+          "core"
+        ]
+      },
       {
         "ci_run_id": "50025259518",
         "corpus_seed": 20260901,
@@ -367,21 +382,6 @@
         "run_id": "20261204-041940",
         "runtime": "docker",
         "started_at": "2026-12-04T04:19:40Z",
-        "suites": [
-          "core"
-        ]
-      },
-      {
-        "ci_run_id": "46431291950",
-        "corpus_seed": 20260901,
-        "cpu_count": 4,
-        "cpu_model": "aarch64 CPU part 0xd49",
-        "emulated": false,
-        "git_commit": "14358030943ffdd5277a97634b0a5ce3faab40ec",
-        "kernel": "Linux 7.0.0-1020-azure",
-        "run_id": "20261130-134457",
-        "runtime": "docker",
-        "started_at": "2026-11-30T13:44:57Z",
         "suites": [
           "core"
         ]
