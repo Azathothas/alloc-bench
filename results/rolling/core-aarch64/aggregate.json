@@ -25,7 +25,7 @@
           "allocator": "jemalloc",
           "beats_control_but_inside_its_own_noise": false,
           "beats_control_every_run": true,
-          "between_run_spread": 0.09348909446854875,
+          "between_run_spread": 0.09692679232891577,
           "crosses_control": false,
           "integration": "rust-global",
           "is_baseline": false,
@@ -47,16 +47,16 @@
             "min": 1.4755512943432407
           },
           "rel_time": {
-            "max": 0.7547525928901507,
-            "median": 0.7401833261866319,
+            "max": 0.7577624400214279,
+            "median": 0.7449840678947346,
             "min": 0.6855535239842441,
             "values": [
+              0.7577624400214279,
               0.7359892848731494,
               0.7443773675001143,
               0.6855535239842441,
               0.7547525928901507,
-              0.7455907682893548,
-              0.7314869470500404
+              0.7455907682893548
             ]
           },
           "variant": "default",
@@ -69,7 +69,7 @@
           "allocator": "rpmalloc",
           "beats_control_but_inside_its_own_noise": false,
           "beats_control_every_run": true,
-          "between_run_spread": 0.09006748595406368,
+          "between_run_spread": 0.09000518729417863,
           "crosses_control": false,
           "integration": "rust-global",
           "is_baseline": false,
@@ -92,28 +92,28 @@
           },
           "rel_time": {
             "max": 0.7831704575738726,
-            "median": 0.7651473783473305,
+            "median": 0.7656769884477995,
             "min": 0.7142555568217858,
             "values": [
+              0.7634782356972647,
               0.7445432451364256,
               0.7692258648904308,
               0.7142555568217858,
               0.7831704575738726,
-              0.7678757411983343,
-              0.7624190154963266
+              0.7678757411983343
             ]
           },
           "variant": "default",
           "within_run_mad": {
             "max": 0.034014817,
-            "min": 0.014092465
+            "min": 0.026300227
           }
         },
         {
           "allocator": "mimalloc",
           "beats_control_but_inside_its_own_noise": false,
           "beats_control_every_run": true,
-          "between_run_spread": 0.041517791469815345,
+          "between_run_spread": 0.04121373001640597,
           "crosses_control": false,
           "integration": "rust-global",
           "is_baseline": false,
@@ -131,20 +131,20 @@
           "rank_stable": true,
           "rel_rss": {
             "max": 4.379259980525803,
-            "median": 4.376338851022395,
+            "median": 4.375121713729309,
             "min": 4.307766059443912
           },
           "rel_time": {
             "max": 0.9265766665578591,
-            "median": 0.9056041943107634,
+            "median": 0.9122854465882482,
             "min": 0.8889779804642747,
             "values": [
+              0.9170996434884333,
               0.923019122548618,
               0.9037371389334637,
               0.8889779804642747,
               0.9265766665578591,
-              0.9074712496880631,
-              0.9018961158548036
+              0.9074712496880631
             ]
           },
           "variant": "default",
@@ -165,10 +165,10 @@
           "loses_to_control_every_run": false,
           "n_runs": 6,
           "positions": [
+            5,
             4,
             4,
             5,
-            4,
             4,
             4
           ],
@@ -194,7 +194,7 @@
           "variant": "default",
           "within_run_mad": {
             "max": 0.039490554,
-            "min": 0.019831383
+            "min": 0.015485355
           }
         },
         {
@@ -209,10 +209,10 @@
           "loses_to_control_every_run": false,
           "n_runs": 6,
           "positions": [
+            4,
             5,
             5,
             4,
-            5,
             5,
             5
           ],
@@ -227,12 +227,12 @@
             "median": 1.0227582586394988,
             "min": 0.9716978870158258,
             "values": [
+              0.9992128612535237,
               1.0486528178120096,
               1.0136320758283384,
               0.9716978870158258,
               1.0422004946949999,
-              1.0318844414506594,
-              1.004457528723562
+              1.0318844414506594
             ]
           },
           "variant": "default",
@@ -271,12 +271,12 @@
             "median": 1.122846255127108,
             "min": 1.0794702527524054,
             "values": [
+              1.0983352569393512,
               1.142366430281842,
               1.1073670482991413,
               1.0794702527524054,
               1.1383254619550747,
-              1.1484009632866568,
-              1.0966416481342884
+              1.1484009632866568
             ]
           },
           "variant": "default",
@@ -294,6 +294,21 @@
     "keep": 6,
     "n_runs": 6,
     "runs": [
+      {
+        "ci_run_id": "52286301096",
+        "corpus_seed": 20260901,
+        "cpu_count": 4,
+        "cpu_model": "aarch64 CPU part 0xd49",
+        "emulated": false,
+        "git_commit": "ba9f8d6dbdae04b5ac0beaa44353f080fa776203",
+        "kernel": "Linux 7.0.0-1020-azure",
+        "run_id": "20261228-113434",
+        "runtime": "docker",
+        "started_at": "2026-12-28T11:34:34Z",
+        "suites": [
+          "core"
+        ]
+      },
       {
         "ci_run_id": "51565207148",
         "corpus_seed": 20260901,
@@ -365,21 +380,6 @@
         "run_id": "20261210-181535",
         "runtime": "docker",
         "started_at": "2026-12-10T18:15:35Z",
-        "suites": [
-          "core"
-        ]
-      },
-      {
-        "ci_run_id": "47831169062",
-        "corpus_seed": 20260901,
-        "cpu_count": 4,
-        "cpu_model": "aarch64 CPU part 0xd49",
-        "emulated": false,
-        "git_commit": "4df3e177f6e398d65d4546bceac144b29fdf33e8",
-        "kernel": "Linux 7.0.0-1020-azure",
-        "run_id": "20261207-133100",
-        "runtime": "docker",
-        "started_at": "2026-12-07T13:31:00Z",
         "suites": [
           "core"
         ]
